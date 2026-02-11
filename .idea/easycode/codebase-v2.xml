@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/customer-alerts/src/main/java/com/example/customer_alerts/dto/AlertRequest.java;C:/Users/lavan/Downloads/customer-alerts/customer-alerts/src/main/java/com/example/customer_alerts/dto/CustomerRequest.java;C:/Users/lavan/Downloads/customer-alerts/customer-alerts/src/main/java/com/example/customer_alerts/Alert.java;C:/Users/lavan/Downloads/customer-alerts/customer-alerts/src/main/java/com/example/customer_alerts/Customer.java;C:/Users/lavan/Downloads/customer-alerts/customer-alerts/src/main/java/com/example/customer_alerts/CustomerAlertsApplication.java;C:/Users/lavan/Downloads/customer-alerts/customer-alerts/src/test/java/com/example/customer_alerts/CustomerAlertsApplicationTests.java;C:/Users/lavan/Downloads/customer-alerts/customer-alerts/HELP.md" />
+  </component>
+</project>
